@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career Atlas · Laboratorio UNIR</title>
+<meta name="description" content="Laboratorio académico sobre competencias y recomendaciones laborales explicables.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./atlas.css">
+<script defer src="./atlas.js"></script>
+</head>
+<body id="inicio">
+<header><a class="brand" href="#inicio"><span aria-hidden="true">✳</span> Career Atlas</a>
+<nav aria-label="Principal"><a href="#proyecto">Proyecto</a><a href="#metodo">Metodología</a><a href="#demo">Demo</a><a href="#equipo">Equipo</a><a href="#estado">Estado</a></nav></header>
+<main>
+<section class="hero">
+<div><small>UNIR &nbsp; / &nbsp; Laboratorio 3058 A</small>
+<h1>De la habilidad<br> a la <em>evidencia.</em></h1>
+<p>¿Cambia una recomendación laboral cuando podemos comprobar cómo se aplicó una competencia?</p>
+<a class="cta" href="#demo">Explorar un ejemplo &nbsp; ↓</a></div>
+<figure><svg viewBox="0 0 460 410" role="img" aria-label="Ruta ilustrativa entre una tarea, una competencia y un puesto">
+<defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#98b5a8"/></pattern>
+<path id="ring" d="M-160 0 Q-180 -95 -85 -118 T59 -155 Q170 -160 157 -46 T89 87 Q29 158 -65 130 T-160 0Z"/></defs>
+<rect width="460" height="410" fill="url(#dots)"/>
+<g transform="translate(223 212) rotate(-23)" fill="none" stroke="#85b7a5">
+<use href="#ring" transform="scale(1.220)"/>
+<use href="#ring" transform="scale(1.136)"/>
+<use href="#ring" transform="scale(1.052)"/>
+<use href="#ring" transform="scale(0.968)"/>
+<use href="#ring" transform="scale(0.884)"/>
+<use href="#ring" transform="scale(0.800)"/>
+<use href="#ring" transform="scale(0.716)"/>
+<use href="#ring" transform="scale(0.632)"/>
+<use href="#ring" transform="scale(0.548)"/>
+<use href="#ring" transform="scale(0.464)"/>
+<use href="#ring" transform="scale(0.380)"/>
+<use href="#ring" transform="scale(0.296)"/>
+<use href="#ring" transform="scale(0.212)"/>
+</g>
+<path d="M64 310 C65 188 147 306 211 198 S357 177 382 77" stroke="#153e36" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
+<g fill="#ffb360" stroke="#163d35" stroke-width="4"><circle cx="64" cy="310" r="10"/><circle cx="211" cy="198" r="10"/><circle cx="382" cy="77" r="10"/></g>
+<g fill="#103f35" font-size="16" font-weight="700"><text x="42" y="345">Tarea</text><text x="224" y="222">Competencia</text><text x="323" y="51">Puesto</text></g></svg></figure>
+</section>
+<section id="proyecto"><small>01 / Proyecto</small><h2>¿Qué aporta una muestra de trabajo?</h2>
+<p>Una lista de habilidades dice poco sobre cómo se usan. Career Atlas estudia si añadir una señal de respaldo revisada cambia el orden de las recomendaciones. JobFit es el antecedente técnico del proyecto.</p>
+<p>El piloto utiliza exclusivamente situaciones ficticias. La pregunta sigue abierta y el laboratorio no toma decisiones de contratación.</p></section>
+<section id="metodo"><small>02 / Metodología</small><h2>Tres formas de comparar</h2>
+<div class="grid"><article><b>A</b><h3>Coincidencia léxica</h3>Compara las competencias declaradas y los requisitos mediante el índice de Jaccard.</article>
+<article><b>B</b><h3>Similitud semántica</h3>SBERT representa el significado de los textos para comparar tareas descritas con palabras distintas.</article>
+<article><b>C</b><h3>Respaldo revisado</h3>Parte de B y considera únicamente competencias respaldadas tras revisión. La falta de evidencia no implica falta de capacidad.</article></div></section>
+<section id="demo"><small>03 / Demostración ilustrativa</small><h2>Explora una tarea</h2>
+<p>Elige un oficio para ver qué habilidad podría examinarse. Estos ejemplos son independientes del estudio y no generan recomendaciones.</p>
+<div class="panel"><label for="caso">Oficio ficticio</label>
+<select id="caso"><option>Encuadernación</option><option>Horticultura</option><option>Cerámica</option></select>
+<div aria-live="polite"><h3 id="skill">Costura de cuadernillos</h3><p id="task">Un taller necesita unir pliegos sin desalinear las páginas.</p><p id="question">¿Cómo se comprobaría que el libro abre sin desprender hojas?</p></div></div></section>
+<section id="equipo"><small>04 / Equipo</small><h2>UNIR · 3058 A</h2><ul><li>Juan Antonio Campoy Lira</li><li>Víctor Felipe Arellano</li><li>Leandro Álvarez Sánchez</li></ul></section>
+<section id="estado"><small>05 / Estado del estudio</small><h2>Evaluación pendiente</h2>
+<p><strong>Implementado.</strong> Comparación léxica, inferencia semántica local y regla de ajuste.</p>
+<p><strong>Verificado.</strong> Reproducción técnica del cálculo y coincidencia de B y C cuando el ajuste es cero.</p>
+<p><strong>Pendiente.</strong> Juicios independientes, revisión del respaldo y análisis de relevancia y fidelidad. Todavía se desconoce si C mejora las recomendaciones.</p></section>
+</main><footer>Career Atlas · Proyecto académico <a href="#inicio">Volver arriba ↑</a></footer>
+</body></html>
