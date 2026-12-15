@@ -1,62 +1,169 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Career Atlas · Laboratorio UNIR</title>
-<meta name="description" content="Laboratorio académico sobre competencias y recomendaciones laborales explicables.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="./atlas.css">
-<script defer src="./atlas.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Career Atlas: origen JobFit, experimento académico A/B/C y tablero de avance para el equipo 3058 A de UNIR.">
+  <meta name="theme-color" content="#123f36">
+  <title>Career Atlas · Qué tenemos, qué falta · UNIR 3058 A</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./atlas.css">
+  <script defer src="./atlas.js"></script>
 </head>
 <body id="inicio">
-<header><a class="brand" href="#inicio"><span aria-hidden="true">✳</span> Career Atlas</a>
-<nav aria-label="Principal"><a href="#proyecto">Proyecto</a><a href="#metodo">Metodología</a><a href="#demo">Demo</a><a href="#equipo">Equipo</a><a href="#estado">Estado</a></nav></header>
-<main>
-<section class="hero">
-<div><small>UNIR &nbsp; / &nbsp; Laboratorio 3058 A</small>
-<h1>De la habilidad<br> a la <em>evidencia.</em></h1>
-<p>¿Cambia una recomendación laboral cuando podemos comprobar cómo se aplicó una competencia?</p>
-<a class="cta" href="#demo">Explorar un ejemplo &nbsp; ↓</a></div>
-<figure><svg viewBox="0 0 460 410" role="img" aria-label="Ruta ilustrativa entre una tarea, una competencia y un puesto">
-<defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#98b5a8"/></pattern>
-<path id="ring" d="M-160 0 Q-180 -95 -85 -118 T59 -155 Q170 -160 157 -46 T89 87 Q29 158 -65 130 T-160 0Z"/></defs>
-<rect width="460" height="410" fill="url(#dots)"/>
-<g transform="translate(223 212) rotate(-23)" fill="none" stroke="#85b7a5">
-<use href="#ring" transform="scale(1.220)"/>
-<use href="#ring" transform="scale(1.136)"/>
-<use href="#ring" transform="scale(1.052)"/>
-<use href="#ring" transform="scale(0.968)"/>
-<use href="#ring" transform="scale(0.884)"/>
-<use href="#ring" transform="scale(0.800)"/>
-<use href="#ring" transform="scale(0.716)"/>
-<use href="#ring" transform="scale(0.632)"/>
-<use href="#ring" transform="scale(0.548)"/>
-<use href="#ring" transform="scale(0.464)"/>
-<use href="#ring" transform="scale(0.380)"/>
-<use href="#ring" transform="scale(0.296)"/>
-<use href="#ring" transform="scale(0.212)"/>
-</g>
-<path d="M64 310 C65 188 147 306 211 198 S357 177 382 77" stroke="#153e36" stroke-width="4" fill="none" stroke-dasharray="8 6"/>
-<g fill="#ffb360" stroke="#163d35" stroke-width="4"><circle cx="64" cy="310" r="10"/><circle cx="211" cy="198" r="10"/><circle cx="382" cy="77" r="10"/></g>
-<g fill="#103f35" font-size="16" font-weight="700"><text x="42" y="345">Tarea</text><text x="224" y="222">Competencia</text><text x="323" y="51">Puesto</text></g></svg></figure>
-</section>
-<section id="proyecto"><small>01 / Proyecto</small><h2>¿Qué aporta una muestra de trabajo?</h2>
-<p>Una lista de habilidades dice poco sobre cómo se usan. Career Atlas estudia si añadir una señal de respaldo revisada cambia el orden de las recomendaciones. JobFit es el antecedente técnico del proyecto.</p>
-<p>El piloto utiliza exclusivamente situaciones ficticias. La pregunta sigue abierta y el laboratorio no toma decisiones de contratación.</p></section>
-<section id="metodo"><small>02 / Metodología</small><h2>Tres formas de comparar</h2>
-<div class="grid"><article><b>A</b><h3>Coincidencia léxica</h3>Compara las competencias declaradas y los requisitos mediante el índice de Jaccard.</article>
-<article><b>B</b><h3>Similitud semántica</h3>SBERT representa el significado de los textos para comparar tareas descritas con palabras distintas.</article>
-<article><b>C</b><h3>Respaldo revisado</h3>Parte de B y considera únicamente competencias respaldadas tras revisión. La falta de evidencia no implica falta de capacidad.</article></div></section>
-<section id="demo"><small>03 / Demostración ilustrativa</small><h2>Explora una tarea</h2>
-<p>Elige un oficio para ver qué habilidad podría examinarse. Estos ejemplos son independientes del estudio y no generan recomendaciones.</p>
-<div class="panel"><label for="caso">Oficio ficticio</label>
-<select id="caso"><option>Encuadernación</option><option>Horticultura</option><option>Cerámica</option></select>
-<div aria-live="polite"><h3 id="skill">Costura de cuadernillos</h3><p id="task">Un taller necesita unir pliegos sin desalinear las páginas.</p><p id="question">¿Cómo se comprobaría que el libro abre sin desprender hojas?</p></div></div></section>
-<section id="equipo"><small>04 / Equipo</small><h2>UNIR · 3058 A</h2><ul><li>Juan Antonio Campoy Lira</li><li>Víctor Felipe Arellano</li><li>Leandro Álvarez Sánchez</li></ul></section>
-<section id="estado"><small>05 / Estado del estudio</small><h2>Evaluación pendiente</h2>
-<p><strong>Implementado.</strong> Comparación léxica, inferencia semántica local y regla de ajuste.</p>
-<p><strong>Verificado.</strong> Reproducción técnica del cálculo y coincidencia de B y C cuando el ajuste es cero.</p>
-<p><strong>Pendiente.</strong> Juicios independientes, revisión del respaldo y análisis de relevancia y fidelidad. Todavía se desconoce si C mejora las recomendaciones.</p></section>
-</main><footer>Career Atlas · Proyecto académico <a href="#inicio">Volver arriba ↑</a></footer>
-</body></html>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Career Atlas, inicio"><span aria-hidden="true">✳</span> Career Atlas <span class="brand-sub">/ UNIR · 3058 A</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#origen">Origen</a><a href="#metodo">Método</a><a href="#estado">Estado</a><a href="#equipo">Equipo</a><a href="#fechas">Fechas</a><a href="#demo">Ejemplos</a><a href="#servidor">Servidor</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="kicker">Maestría en Inteligencia Artificial · Equipo 3058 A</p>
+        <h1 id="titulo">De encontrar vacantes a <em>explicar por qué encajan.</em></h1>
+        <p class="hero-summary">Career Atlas investiga si una recomendación laboral es más útil cuando se revisa la evidencia de las competencias, no solo las palabras de un CV.</p>
+        <div class="actions"><a class="btn primary" href="#estado">Ver el paquete actual ↓</a><a class="btn outline" href="#equipo">Qué le toca a cada quien</a></div>
+      </div>
+      <aside class="hero-card" aria-label="Resumen en un minuto">
+        <span class="pill gold">Corte de información · 14 dic 2026</span>
+        <h2>En un minuto</h2>
+        <ol class="tl">
+          <li><strong>Ya existe:</strong> corpus congelado, modelos A y B ejecutados, fórmula C probada.</li>
+          <li><strong>Falta:</strong> etiquetado humano R01/R02 y revisión de seis evidencias.</li>
+          <li><strong>Después:</strong> comparar A/B/C, analizar resultados y entregar documentos y video.</li>
+        </ol>
+        <div class="micro">Propuesta inicial: <strong>10/10</strong> · No equivale a calificación del trabajo final.</div>
+      </aside>
+    </section>
+    <p class="banner"><strong>Importante:</strong> esta página es una guía pública de seguimiento, no la entrega del campus ni un sistema de evaluación laboral. Los estados se actualizan manualmente; las casillas individuales no cambian el progreso de todos.</p>
+
+    <section id="origen" class="section" aria-labelledby="t-origen">
+      <div class="section-title"><span class="eyebrow"><span id="proyecto">01 / Origen del proyecto</span></span><h2 id="t-origen">¿Cómo surgió JobFit y por qué existe Career Atlas?</h2></div>
+      <div class="story-steps">
+        <article><span class="step">01 · Necesidad</span><h3>Una búsqueda laboral más útil</h3><p>El primer objetivo personal fue ayudar a un familiar a localizar vacantes acordes con sus habilidades. La exploración pasó de sitios de empleo, con limitaciones para automatizar búsquedas, a soluciones basadas en fuentes como Adzuna.</p></article>
+        <article><span class="step">02 · Antecedente</span><h3>JobFit</h3><p>Se desarrolló un prototipo para consultar, normalizar, filtrar y priorizar oportunidades. Evolucionó con apoyo de herramientas de IA. Partes de ese desarrollo tienen antecedentes de código externo y su reutilización se revisa por separado.</p></article>
+        <article><span class="step">03 · Investigación</span><h3>Career Atlas</h3><p>La propuesta académica no consiste en repetir un buscador. Consiste en <strong>medir</strong> si relacionar competencias con evidencias revisadas mejora la pertinencia y la explicación del ranking.</p></article>
+      </div>
+      <p class="note">JobFit y Nexus son antecedentes técnicos previos, no desarrollos que atribuyamos al equipo como innovación nueva. Career Atlas es el <strong>experimento académico independiente</strong>. La propuesta aprobada delimita un prototipo TI, principalmente júnior y semisénior.</p>
+    </section>
+
+    <section id="metodo" class="section" aria-labelledby="t-metodo">
+      <div class="section-title"><span class="eyebrow">02 — La pregunta que queremos responder</span><h2 id="t-metodo">Tres métodos. Una comparación justa.</h2><p>El mismo conjunto sintético de perfiles y vacantes se compara con tres enfoques; no se busca demostrar por adelantado que C gana.</p></div>
+      <div class="model-grid">
+        <article><div class="model-letter">A</div><h3>Palabras</h3><p>Coincidencia léxica de habilidades y requisitos con <strong>Jaccard</strong>. Sirve como línea base sencilla.</p></article>
+        <article><div class="model-letter">B</div><h3>Significado</h3><p>Representaciones semánticas mediante <strong>SBERT</strong>. Compara descripciones aunque usen palabras diferentes.</p></article>
+        <article class="accent"><div class="model-letter">C</div><h3>Evidencia revisada</h3><p>Parte de B e incorpora respaldo humano aceptado de competencias. <strong>Sin evidencia, C = B</strong> en la fórmula del piloto.</p></article>
+      </div>
+      <div class="method-foot"><div><strong>Hipótesis por comprobar</strong><p>¿Mejora C la relevancia y la fidelidad de las explicaciones frente a B? Se usarán revisiones independientes y métricas como nDCG@5 y Precision@5.</p></div><div><strong>Límite deliberado</strong><p>Que una habilidad no tenga un archivo de respaldo <strong>no prueba</strong> que la persona no la tenga. El método no verifica identidades ni garantiza contrataciones.</p></div></div>
+    </section>
+
+    <section id="estado" class="section" aria-labelledby="t-paquete">
+      <div class="section-title"><span class="eyebrow">03 / Estado del piloto</span><h2 id="t-paquete">Nuestro paquete de trabajo — Equipo 3058 A</h2><p><span id="paquete">Corte del 14 de diciembre de 2026.</span> Las pruebas técnicas comprueban el funcionamiento. La utilidad de C frente a B sigue pendiente de evaluación. <a class="text-link" href="#fechas">Consultar entregas</a></p></div>
+      <div class="package-summary" aria-label="Contenido del paquete">
+        <div><span class="num">3</span><span>perfiles TI sintéticos</span></div>
+        <div><span class="num">10</span><span>vacantes sintéticas</span></div>
+        <div><span class="num">30</span><span>parejas perfil–vacante</span></div>
+        <div><span class="num">6</span><span>evidencias por revisar</span></div>
+        <div><span class="num">2 × 30</span><span>juicios humanos pendientes</span></div>
+      </div>
+      <div class="status-columns">
+        <article class="status-card"><h3><span class="dot done"></span> Ya tenemos</h3><ul>
+          <li>Propuesta inicial calificada con <strong>10/10</strong>.</li>
+          <li>Corpus sintético <strong>v1.0.0 congelado</strong>.</li>
+          <li>Modelo A ejecutado; modelo B ejecutado con SBERT real en CPU.</li>
+          <li>Regla C implementada y probada con <strong>E = 0</strong>.</li>
+          <li>Paquetes ciegos R01 y R02 preparados.</li>
+          <li><strong>22/22</strong> pruebas reportadas en la preparación de revisión humana.</li>
+          <li>Guía pública y demostración ilustrativa en GitHub Pages.</li>
+        </ul></article>
+        <article class="status-card"><h3><span class="dot pending"></span> Falta validar</h3><ul>
+          <li>Confirmar las tres responsabilidades propuestas.</li>
+          <li>Recibir 30 juicios de R01 y 30 de R02, separados.</li>
+          <li>Resolver discrepancias sin consultar previamente los rankings.</li>
+          <li>Revisar y aceptar o rechazar las seis evidencias.</li>
+          <li>Ejecutar C con el respaldo realmente aceptado.</li>
+          <li>Calcular métricas, analizar limitaciones y cerrar documentos.</li>
+          <li>Confirmar requisitos exactos de cada entrega en el aula.</li>
+        </ul></article>
+        <article class="status-card"><h3><span class="dot next-dot"></span> Próxima acción</h3><ol>
+          <li>Compartir <strong>R01</strong> y <strong>R02</strong> individualmente, no en esta web.</li>
+          <li>Completar la <strong>Entrega 2</strong> del 4 de enero.</li>
+          <li>Consolidar revisiones y ejecutar el análisis A/B/C.</li>
+          <li>Documentar Scrum y Lean Startup para Entrega 3.</li>
+          <li>Preparar documento final y video con resultados reales.</li>
+        </ol></article>
+      </div>
+      <p class="privacy-box"><strong>¿Dónde están los materiales?</strong> El corpus, las claves de correspondencia y los ZIP R01/R02 no se publican aquí. Coordinación los distribuye de forma privada. El repositorio académico es independiente del repositorio de esta web.</p>
+    </section>
+
+    <section id="equipo" class="section" aria-labelledby="t-equipo">
+      <div class="section-title"><span class="eyebrow">04 — Coordinación sin complicarnos</span><h2 id="t-equipo">Tres personas, entregables concretos</h2><p>La asignación es una <strong>propuesta</strong> hasta que cada integrante la acepte. No registramos participación que no haya ocurrido.</p></div>
+      <div class="team-grid">
+        <article><span class="pill subtle">Propuesto · R01</span><h3>Víctor Felipe Arellano</h3><p>Revisar <strong>30 parejas</strong> perfil–vacante sin ver los resultados de los modelos.</p><div class="chip-line"><b>Entregar:</b> plantilla R01 con etiquetas 0/1/2 y observaciones necesarias.</div></article>
+        <article><span class="pill subtle">Propuesto · R02</span><h3>Leandro Álvarez Sánchez</h3><p>Revisar otras <strong>30 parejas</strong> de manera independiente. Posteriormente, apoyo documental si lo acepta.</p><div class="chip-line"><b>Entregar:</b> plantilla R02 con grados 0/1/2 y observaciones. Apoyo metodológico opcional.</div></article>
+        <article><span class="pill subtle">Propuesto · Coordinación</span><h3>Juan Antonio Campoy Lira</h3><p>Preparar y distribuir materiales, integrar respuestas y analizar el experimento con apoyo de Codex y revisión humana.</p><div class="chip-line"><b>Entregar:</b> resultados reproducibles y versión lista para el aula.</div></article>
+      </div>
+      <div class="workflow"><h3>Paquetes R01 / R02: cómo se revisan</h3><p><strong>1.</strong> Recibe tu ZIP privado. &nbsp; <strong>2.</strong> Evalúa cada pareja con 0 = no adecuado, 1 = parcial, 2 = adecuado. &nbsp; <strong>3.</strong> Devuelve tu plantilla sin consultar otras respuestas, evidencias, rankings ni puntuaciones A/B/C. &nbsp; <strong>4.</strong> Coordinación documenta los desacuerdos y su resolución. Solo tras cerrar los juicios se revisan las evidencias.</p></div>
+      <div class="check-wrap" id="checklist">
+        <div class="check-head"><div><h3>Mi checklist personal</h3><p>Se guarda <strong>solo en este navegador</strong>. Las marcas no se sincronizan ni acreditan el avance del equipo.</p></div><strong id="counter" aria-live="polite">0/10</strong></div>
+        <div class="check-list" id="check-list">
+          <label><input data-task="accept" type="checkbox"><span>Confirmar quién acepta R01, R02 y coordinación.</span><small>Equipo</small></label>
+          <label><input data-task="r01send" type="checkbox"><span>Compartir el paquete R01 de manera privada.</span><small>Coordinación</small></label>
+          <label><input data-task="r02send" type="checkbox"><span>Compartir el paquete R02 de manera privada.</span><small>Coordinación</small></label>
+          <label><input data-task="r01return" type="checkbox"><span>Completar y devolver las 30 respuestas de R01.</span><small>Víctor · propuesto</small></label>
+          <label><input data-task="r02return" type="checkbox"><span>Completar y devolver las 30 respuestas de R02.</span><small>Leandro · propuesto</small></label>
+          <label><input data-task="resolve" type="checkbox"><span>Resolver desacuerdos con registro de revisión.</span><small>Equipo</small></label>
+          <label><input data-task="evidence" type="checkbox"><span>Revisar las seis evidencias tras cerrar las etiquetas.</span><small>Coordinación</small></label>
+          <label><input data-task="run" type="checkbox"><span>Ejecutar C solo con evidencias aceptadas.</span><small>Coordinación</small></label>
+          <label><input data-task="metrics" type="checkbox"><span>Comparar las métricas de A/B/C y escribir conclusiones.</span><small>Coordinación</small></label>
+          <label><input data-task="deliver" type="checkbox"><span>Completar entregas y verificar acuses en el campus.</span><small>Equipo</small></label>
+        </div>
+        <div class="check-actions"><button class="btn primary" type="button" id="copy-report">Copiar mi avance</button><button class="plain-button" type="button" id="clear-checks">Limpiar mis marcas</button><p id="copy-message" aria-live="polite"></p></div>
+      </div>
+    </section>
+
+    <section id="fechas" class="section" aria-labelledby="t-fechas">
+      <div class="section-title"><span class="eyebrow">05 — Calendario académico</span><h2 id="t-fechas">Tres entregas próximas</h2><p>Fechas reportadas por el campus. Los paquetes mínimos de abajo son una propuesta organizativa; deben cotejarse con la consigna oficial.</p></div>
+      <div class="date-grid">
+        <article><div class="date-head"><span>04 ENE · 2027</span><span class="pill gold">Sin envío reportado</span></div><h3>Entrega 2</h3><p>Comunicar de forma clara problema, solución, alcance y avance verificable. Confirmar formato y requisitos en el campus.</p><p class="deliverable-line">Paquete: esquema de solución + alcance mínimo/deseable + evidencia disponible.</p></article>
+        <article><div class="date-head"><span>11 ENE · 2027</span><span class="pill gold">Sin envío reportado</span></div><h3>Entrega 3</h3><p>Documentar Scrum y Lean Startup con registros reales. Confirmar la consigna en el campus.</p><p class="deliverable-line">Paquete: backlog + sprints + MVP + retroalimentación registrada.</p></article>
+        <article><div class="date-head"><span>18 ENE · 2027</span><span class="pill gold">Sin envío reportado</span></div><h3>Documento final y video</h3><p>Integrar objetivos, método, desarrollo, evaluación, resultados, limitaciones y exposición.</p><p class="deliverable-line">Paquete: documento + referencias + presentación + video + acuse de entrega.</p></article>
+      </div>
+      <p class="note"><strong>Alcance mínimo.</strong> El profesor pidió distinguir el mínimo de las mejoras. El primer incremento del MVP es terminar la comparación con 3 perfiles y 10 vacantes. Ampliar a 24 perfiles y 25 vacantes sigue siendo una meta preliminar.</p>
+      <details><summary>Plan propuesto de Scrum y Lean Startup</summary><p>El Product Backlog ordena las tareas por prioridad y responsable. El primer sprint prepara datos y métodos. El segundo reúne juicios independientes, compara C con B y documenta límites. En cada revisión se recoge retroalimentación y en la retrospectiva se acuerda una mejora.</p><p>Construir el piloto, medir relevancia y fidelidad, y aprender de los aciertos y errores antes de ampliar la muestra. Registrar únicamente actividades realizadas.</p><p>Para la memoria y el vídeo se propone presentar introducción, objetivos, desarrollo, evaluación, resultados, conclusiones y limitaciones.</p></details>
+    </section>
+
+    <section id="demo" class="section" aria-labelledby="t-demo">
+      <div class="section-title"><span class="eyebrow">06 — Ejemplos fáciles de tecnología</span><h2 id="t-demo">¿Cómo se ve una competencia con respaldo?</h2><p>Selecciona un perfil ficticio. Son ejemplos <strong>ilustrativos fuera del corpus congelado</strong>; no ejecutan SBERT ni representan resultados del experimento.</p></div>
+      <div class="demo-box">
+        <label for="role-choice">Perfil de ejemplo</label>
+        <select id="role-choice">
+          <option value="sap">Consultor SAP FI</option>
+          <option value="python">Programador Python / SQL</option>
+          <option value="lead">Líder técnico</option>
+        </select>
+        <div class="demo-result" aria-live="polite">
+          <div><span class="eyebrow light">Competencia y tarea</span><h3 id="role-title">Consultor SAP FI</h3><p id="role-task">Una vacante pide documentar y validar procesos financieros con SAP.</p></div>
+          <div><span class="eyebrow light">Ejemplo de respaldo revisable</span><h3 id="role-evidence">Informe ficticio de pruebas de aceptación</h3><p id="role-question">¿Existe una prueba revisada y autorizada que permita conectar el trabajo realizado con ese requisito?</p></div>
+        </div>
+        <div class="three-lenses"><span><b>A</b> coincidencias de palabras</span><span><b>B</b> cercanía semántica</span><span><b>C</b> añade evidencia aceptada</span></div>
+        <p class="demo-caveat" id="role-caveat">La capacidad no se descarta por no disponer de una prueba compartible. El respaldo solo modifica una señal del experimento.</p>
+      </div>
+    </section>
+
+    <section id="servidor" class="section" aria-labelledby="t-servidor">
+      <div class="section-title"><span class="eyebrow">07 — Publicación y futuro</span><h2 id="t-servidor">La web existe; el despliegue en servidor es otra etapa.</h2><p>No vamos a frenar la entrega académica por infraestructura adicional.</p></div>
+      <div class="hosting-grid">
+        <article class="hosting live"><span class="pill success">Disponible en GitHub Pages</span><h3>Sitio público estático</h3><p>Esta página explica el objetivo, muestra el avance y coordina tareas. No consulta las vacantes reales ni almacena evaluaciones del equipo.</p><a class="text-link" href="https://campoy-nexus-lab.github.io/CareerAtlas-UNIR-Demo/" target="_blank" rel="noopener noreferrer">Abrir la web publicada ↗</a><p class="micro">El proyecto experimental se mantiene en GitHub privado con acceso sujeto a permisos.</p></article>
+        <article class="hosting future"><span class="pill gold">Planeado · sin desplegar</span><h3>Servidor propio + dominio</h3><p>Se ha reportado un servidor Linux doméstico operativo, con Docker instalado previamente. <strong>Career Atlas no está desplegado allí</strong>; su estado actual y permisos requieren verificación nueva.</p><p>Después del proyecto mínimo: validar el servidor y la seguridad, aislar el despliegue, configurar dominio y HTTPS, verificar respaldos y probar funcionamiento y recuperación.</p><p class="micro">Dominio: <strong>no elegido ni configurado</strong>. Sin abrir puertos ni dar acceso al servidor por esta web.</p></article>
+      </div>
+      <div class="hosting-rule"><strong>Decisión de alcance:</strong> GitHub Pages basta para compartir la guía y una demostración ilustrativa. El servidor, dominio, integración real de JobFit y perfiles laborales personales son trabajo futuro, no condición para las entregas de enero.</div>
+    </section>
+
+    <section class="finish" aria-label="Resumen de prioridades"><span class="eyebrow">Prioridad del equipo</span><h2>Confirmar responsables y distribuir los paquetes.</h2><p>Si completamos el mínimo con evidencia verificable, tendremos una investigación defendible. Las mejoras al producto pueden continuar después, sin inventar resultados ni ampliar el alcance del corpus.</p><div class="actions"><a class="btn primary" href="#checklist">Ir al checklist</a><a class="btn outline" href="https://github.com/Campoy-Nexus-Lab/CareerAtlas-UNIR-Demo" target="_blank" rel="noopener noreferrer">Repositorio de esta web ↗</a></div></section>
+  </main>
+  <footer><p>Career Atlas · Equipo 3058 A · UNIR · Guía informativa, no plataforma de contratación.</p><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
