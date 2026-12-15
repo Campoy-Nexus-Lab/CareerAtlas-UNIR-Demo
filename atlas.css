@@ -7,3 +7,10 @@
 .status-card .future-dot{background:#766292}
 #equipo details{margin:16px 0 24px;padding:18px 22px;background:var(--mint);border-radius:14px}
 #equipo details p{max-width:78ch}
+
+/* Materiales y módulos */
+#materiales article,.modules,.roadmap{overflow-wrap:anywhere}
+#materiales .text-link{display:inline-block;padding:10px 0}
+.modules{margin:32px 0}.modules summary,.roadmap summary{padding:4px 0}
+.roadmap{margin-top:18px;border-top:1px solid var(--line)}
+.roadmap li{margin-bottom:12px;max-width:76ch}
