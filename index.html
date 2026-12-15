@@ -15,7 +15,7 @@
   <header class="topbar">
     <a class="brand" href="#inicio" aria-label="Career Atlas, inicio"><span aria-hidden="true">✳</span> Career Atlas <span class="brand-sub">/ UNIR · 3058 A</span></a>
     <nav aria-label="Navegación principal">
-      <a href="#origen">Origen</a><a href="#metodo">Método</a><a href="#estado">Estado</a><a href="#equipo">Equipo</a><a href="#fechas">Fechas</a><a href="#demo">Ejemplos</a><a href="#servidor">Servidor</a>
+      <a href="#origen">Origen</a><a href="#metodo">Método</a><a href="#estado">Estado</a><a href="#materiales">Materiales</a><a href="#equipo">Equipo</a><a href="#fechas">Fechas</a><a href="#demo">Ejemplos</a><a href="#servidor">Servidor</a>
     </nav>
   </header>
   <main id="contenido">
@@ -91,24 +91,41 @@
         </ol></article>
         <article class="status-card"><h3><span class="dot future-dot"></span> Trabajo futuro</h3><p>La meta preliminar era evaluar 24 perfiles y 25 vacantes. Ampliar el piloto requiere justificar qué pregunta adicional se responderá y cómo se validará.</p><a class="text-link" href="#servidor">Plan de alojamiento</a></article>
       </div>
-      <p class="privacy-box"><strong>¿Dónde están los materiales?</strong> El corpus, las claves de correspondencia y los ZIP R01/R02 no se publican aquí. Coordinación los distribuye de forma privada. El repositorio académico es independiente del repositorio de esta web.</p>
+      <p class="privacy-box">Para empezar, solicita solo tu paquete de revisión. Las hojas individuales y los resultados se conservan en privado.</p>
     </section>
-
+    <section id="materiales" class="section" aria-labelledby="t-materiales">
+      <div class="section-title"><span class="eyebrow">Antes de evaluar</span><h2 id="t-materiales">Materiales para empezar</h2><p>Cada revisor recibe su propia hoja para las mismas 30 parejas. Devuelve la hoja en privado antes de comentar tus decisiones.</p></div>
+      <div class="team-grid">
+        <article><span class="pill subtle">Acceso privado</span><h3>Paquete R01 — Víctor</h3><p id="acceso-r01">Paquete preparado. Solicitar acceso a coordinación.</p></article>
+        <article><span class="pill subtle">Acceso privado</span><h3>Paquete R02 — Leandro</h3><p id="acceso-r02">Paquete preparado. Solicitar acceso a coordinación.</p></article>
+        <article><span class="pill gold">Práctica pública</span><h3>Ejemplo de evaluación</h3><p>Un caso ficticio de accesibilidad web y una hoja vacía.</p><p><strong>EJEMPLO — NO UTILIZAR PARA LA EVALUACIÓN ACADÉMICA</strong></p><a class="text-link" download href="./ejemplo-publico.zip">Descargar ejemplo ZIP ↓</a></article>
+      </div>
+    </section>
     <section id="equipo" class="section" aria-labelledby="t-equipo">
       <div class="section-title"><span class="eyebrow">04 / Equipo 3058 A</span><h2 id="t-equipo">Qué puede aportar cada integrante</h2><p>Las responsabilidades están propuestas y pendientes de aceptación. Registrar cada aportación con su fecha y una prueba verificable.</p></div>
       <div class="team-grid">
         <article><span class="pill subtle">Propuesto · R01</span><h3>Víctor Felipe Arellano</h3><p>Evaluar de forma independiente las mismas 30 parejas que R02.</p><div class="chip-line"><b>Entrega verificable</b> · Plantilla R01 privada con 30 grados, motivos y fechas.</div><p>Tras cerrar su evaluación puede revisar la interfaz y las explicaciones, plantear casos de prueba, aclarar recomendaciones y corregir documentación.</p></article>
         <article><span class="pill subtle">Propuesto · R02</span><h3>Leandro Álvarez Sánchez</h3><p>Revisar las mismas 30 parejas que R01 con criterio independiente.</p><div class="chip-line"><b>Entrega verificable</b> · Plantilla R02 privada con 30 grados, motivos y fechas.</div><p>Tras cerrar su evaluación puede investigar el estado del arte, verificar referencias, documentar Scrum y Lean Startup e interpretar resultados, conclusiones y limitaciones.</p></article>
-        <article><span class="pill subtle">Propuesto · Coordinación</span><h3>Juan Antonio Campoy Lira</h3><p>Coordinar entregas, desarrollar e integrar el experimento con apoyo de Codex, consolidar juicios, ejecutar A/B/C y analizar métricas.</p><div class="chip-line"><b>Entrega verificable</b> · Registro de decisiones, ejecución reproducible y memoria integrada.</div><p>Preparar por separado el futuro alojamiento.</p></article>
+        <article><span class="pill subtle">Propuesto · Coordinación</span><h3>Juan Antonio Campoy Lira</h3>
+          <p>Coordinar entregas, desarrollar e integrar A/B/C, consolidar juicios, ejecutar pruebas y documentar resultados en la memoria académica.</p>
+          <div class="chip-line"><b>Antecedente técnico</b> · Linux, Docker, PostgreSQL, FastAPI y el frontend de Nexus. La seguridad básica y el acceso remoto se probaron previamente.</div>
+          <p>Después del piloto, preparar el entorno aislado y su base de datos, validar el despliegue, el dominio, HTTPS, la seguridad y la recuperación. <a class="text-link" href="#servidor">Ver plan</a></p>
+        </article>
       </div>
       <p class="note"><strong>Propuesta para todo el equipo.</strong> Aceptar y registrar tareas, revisar entregables, aportar a la memoria, validar conclusiones y preparar presentación y vídeo. Conservar el documento, la revisión, el commit, la prueba o la observación correspondiente.</p>
       <div class="workflow"><h3>Paquetes R01 / R02: cómo se revisan</h3><p><strong>1.</strong> Recibe tu ZIP privado. &nbsp; <strong>2.</strong> Evalúa cada pareja con 0 = no adecuado, 1 = parcial, 2 = adecuado. &nbsp; <strong>3.</strong> Devuelve tu plantilla sin consultar otras respuestas, evidencias, rankings ni puntuaciones A/B/C. &nbsp; <strong>4.</strong> Coordinación documenta los desacuerdos y su resolución. Solo tras cerrar los juicios se revisan las evidencias.</p></div>
-      <details><summary>Cómo proponer mejoras tras cerrar ambas revisiones</summary>
+      <div id="colaborar" class="modules">
+        <h3>¿Quieres aportar código o documentación?</h3>
+        <p>Tras cerrar tu revisión ciega, solicita un módulo a coordinación. Estos paquetes están propuestos. Los nombres indican qué archivos se podrían autorizar y no son enlaces de descarga.</p>
         <p>Cada integrante podrá proponer tareas adicionales y mejoras, siempre que no afecten el alcance mínimo ni comprometan las evaluaciones independientes.</p>
-        <ul><li>A · Interfaz ilustrativa y accesibilidad.</li><li>B · Pruebas y validaciones con datos de control.</li><li>C · Documentación y metodología.</li><li>D · Claridad de explicaciones con ejemplos ajenos al estudio.</li></ul>
+        <details><summary>A · Interfaz y accesibilidad</summary><p>Facilitar la navegación con teclado. El paquete se limitaría a index.html, atlas.css y atlas.js de la demo pública.</p><p><b>Prueba mínima.</b> Recorre el menú con Tab y activa un enlace con Intro. El foco debe ser visible y llegar a la sección elegida.</p><p>Propón la mejora con una captura y el cambio de estilo propuesto.</p></details>
+        <details><summary>B · Validaciones y pruebas</summary><p>Detectar identificadores repetidos. El paquete se limitaría a prueba_control.py y control.json.</p><p><b>Prueba mínima.</b> Ejecuta la prueba con dos identificadores iguales. El validador debe rechazar el duplicado.</p><p>Propón la mejora con un caso límite y la salida esperada.</p></details>
+        <details><summary>C · Perfiles ficticios</summary><p>Normalizar habilidades de ejemplos inventados. El paquete se limitaría a perfil_ejemplo.json y normalizar.py.</p><p><b>Prueba mínima.</b> Procesa dos variantes de una habilidad con espacios y mayúsculas. Debe quedar una sola entrada.</p><p>Propón la mejora con una regla y un ejemplo antes y después.</p></details>
+        <details><summary>D · API de empleo simulada</summary><p>Interpretar una oferta sin conectarse a un proveedor. El paquete se limitaría a respuesta_simulada.json y lector.py.</p><p><b>Prueba mínima.</b> Lee la respuesta local sin red. Deben aparecer el título y los requisitos ficticios. Este ejercicio no implica que Career Atlas use Adzuna en producción.</p><p>Propón la mejora con un caso con un campo ausente y su manejo.</p></details>
+        <details><summary>E · Documentación académica</summary><p>Mejorar la claridad del método. El paquete se limitaría a metodo_ejemplo.md y referencias.md.</p><p><b>Prueba mínima.</b> Contrasta una afirmación con su fuente. Debe quedar identificada la referencia que la sustenta.</p><p>Propón la mejora con una corrección breve con su referencia verificable.</p></details>
         <p>Coordinación preparará solo el módulo autorizado para cada tarea. Revisará los archivos y el historial de cualquier repositorio compartido, incluidos los elementos eliminados. Un archivo de exclusiones por sí solo no protege el historial.</p>
         <p>Excluir corpus, claves, juicios individuales, resultados privados, credenciales, variables de entorno, configuraciones del servidor, datos personales o corporativos y código de procedencia incierta. Cada propuesta se devuelve por canal privado con cambio acotado, motivo y prueba para revisión.</p>
-      </details>
+      </div>
       <div class="check-wrap" id="checklist">
         <div class="check-head"><div><h3>Mi checklist personal</h3><p>Se guarda <strong>solo en este navegador</strong>. Las marcas no se sincronizan ni acreditan el avance del equipo.</p></div><strong id="counter" aria-live="polite">0/10</strong></div>
         <div class="check-list" id="check-list">
@@ -157,11 +174,26 @@
     </section>
 
     <section id="servidor" class="section" aria-labelledby="t-servidor">
-      <div class="section-title"><span class="eyebrow">07 / Infraestructura</span><h2 id="t-servidor">Desarrollo y alojamiento futuro</h2><p>El servidor propio es opcional para completar el experimento y las entregas de enero.</p></div>
+      <div class="section-title"><span class="eyebrow">07 / Infraestructura</span><h2 id="t-servidor">Desarrollo y alojamiento futuro</h2><p>La guía se comparte mediante GitHub Pages. El experimento y las entregas de enero pueden completarse sin servidor propio ni dominio.</p></div>
       <div class="hosting-grid">
-        <article class="hosting live"><span class="pill success">Disponible en GitHub Pages</span><h3>Sitio público estático</h3><p>Esta página explica el objetivo, muestra el avance y coordina tareas. No consulta las vacantes reales ni almacena evaluaciones del equipo.</p><a class="text-link" href="https://campoy-nexus-lab.github.io/CareerAtlas-UNIR-Demo/" target="_blank" rel="noopener noreferrer">Abrir la web publicada ↗</a><p class="micro">El proyecto experimental se mantiene en GitHub privado con acceso sujeto a permisos.</p></article>
-        <article class="hosting future"><span class="pill gold">En preparación</span><h3>Servidor Linux propio</h3><p>Juan Antonio prepara por separado la opción de alojar Career Atlas con un dominio personalizado. Aún no hay despliegue funcional acreditado ni dominio configurado y validado.</p><p>Falta comprobar disponibilidad, aislar la aplicación, configurar dominio y HTTPS, definir autenticación si se necesita, verificar seguridad y respaldos y probar funcionamiento y recuperación.</p></article>
+        <article class="hosting live"><span class="pill success">Infraestructura base · Previamente validada</span>
+          <h3>Nexus Server</h3><p>El 11 de diciembre de 2026 se reportaron pruebas satisfactorias en Lenovo con Ubuntu 26.04.1, Docker Engine y Compose. El acceso remoto por clave SSH y el firewall UFW estaban operativos.</p>
+          <p>PostgreSQL 18.7 funcionaba en un contenedor privado sin puerto publicado. FastAPI y el frontend Nexus servido por Nginx estaban operativos. La prueba web local mediante túnel SSH devolvió HTTP 200.</p>
+          <p><strong>Estado histórico.</strong> La disponibilidad actual requiere nuevas pruebas.</p></article>
+        <article class="hosting future"><span class="pill gold">Career Atlas · No desplegado en servidor propio</span>
+          <h3>Qué queda pendiente</h3><ul><li>Base de datos de Career Atlas.</li><li>Dominio y HTTPS de ese dominio.</li><li>Respaldos, restauración y recuperación del proyecto.</li></ul>
+          <p>La web pública es una guía estática. El proyecto académico se mantiene en GitHub privado con acceso restringido.</p></article>
       </div>
+      <details class="roadmap"><summary>Plan de alojamiento en seis fases</summary>
+        <ol>
+          <li><b>S1 · Verificación.</b> Revisar capacidad, servicios y seguridad.</li>
+          <li><b>S2 · Aislamiento.</b> Crear un proyecto Docker Compose separado con redes y volúmenes propios.</li>
+          <li><b>S3 · Datos.</b> Comparar una instancia PostgreSQL propia con una base aislada lógicamente en la instancia existente. Usar una base exclusiva y una cuenta de mínimos privilegios, sin reutilizar credenciales ni permisos de Nexus.</li>
+          <li><b>S4 · Aplicación.</b> Probar el backend en privado con datos ficticios.</li>
+          <li><b>S5 · Recuperación.</b> Verificar integridad y persistencia. Ensayar respaldo, restauración y recuperación.</li>
+          <li><b>S6 · Dominio.</b> Elegir y adquirir el dominio, configurar DNS, HTTPS y controles de acceso. Mantener PostgreSQL y la administración fuera de Internet.</li>
+        </ol>
+      </details>
     </section>
 
     <section class="finish" aria-label="Resumen de prioridades"><span class="eyebrow">Prioridad del equipo</span><h2>Confirmar responsables y distribuir los paquetes.</h2><div class="actions"><a class="btn primary" href="#checklist">Ir al checklist</a><a class="btn outline" href="https://github.com/Campoy-Nexus-Lab/CareerAtlas-UNIR-Demo" target="_blank" rel="noopener noreferrer">Repositorio de esta web ↗</a></div></section>
